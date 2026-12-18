@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фішинг та соціальна інженерія</title>
+</head>
+<body class="detail-page">
+
+    <header>
+        <div class="brand">
+            <span>Посібник з кібербезпеки</span>
+        </div>
+        <div class="user-panel">
+            <span>Користувач: <strong id="displayUser">Гість</strong></span>
+            <button class="logout-btn" id="logoutBtn">Вийти</button>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <div class="detail-top">
+            <a href="index.html" class="back-btn">← Назад на головну</a>
+            <span style="color: #aaaaaa;">Розділ: Фішинг та соціальна інженерія</span>
+        </div>
+
+        <section class="detail-hero">
+            <h1>Фішинг та соціальна інженерія</h1>
+            <p>
+                Фішинг — це вид кібератаки, за якого зловмисники маскуються під банки, поштові сервіси,
+                месенджери або державні портали, щоб змусити людину ввести логін, пароль, CVV-код чи код 2FA.
+                Соціальна інженерія спирається не на злом коду, а на психологію: терміновість, страх втратити
+                акаунт або обіцянку вигоди.
+            </p>
+        </section>
+
+        <figure class="detail-gallery">
+            <div class="media-card">
+                <img src="media/431.jpg" alt="Підроблена сторінка входу">
+                <figcaption>1. Клон сторінки авторизації з підміненим доменом.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/432.jpg" alt="Підозрілий лист або повідомлення">
+                <figcaption>2. Лист чи повідомлення з вимогою терміново підтвердити дані.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/433.jpg"Перевірка адреси сайту та 2FA">
+                <figcaption>3. Перевірка URL та використання менеджера паролів.</figcaption>
+            </div>
+        </figure>
+
+        <section class="detail-sections">
+            <div class="detail-box">
+                <h2>Основні сценарії атак</h2>
+                <ul>
+                    <li><strong>Clone phishing:</strong> копія реального листа чи сайту з підміненим посиланням.</li>
+                    <li><strong>Spear phishing:</strong> цільова атака під конкретну людину або організацію.</li>
+                    <li><strong>Smishing та vishing:</strong> шахрайство через SMS, месенджери або фейкові дзвінки «служби безпеки».</li>
+                    <li><strong>AiTM-фішинг:</strong> проксі-сторінка, яка перехоплює сесію навіть після введення одноразового коду.</li>
+                </ul>
+            </div>
+
+            <div class="detail-box">
+                <h2>Як захиститися на практиці</h2>
+                <ul>
+                    <li>Завжди звіряйте домен в адресному рядку, а не лише назву в тексті.</li>
+                    <li>Не переходьте за посиланнями з термінових повідомлень — відкривайте сервіс із закладок.</li>
+                    <li>Використовуйте менеджер паролів: він не підставить пароль на чужому домені.</li>
+                    <li>Увімкніть апаратну або застосункову 2FA (TOTP / Passkeys) замість SMS.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

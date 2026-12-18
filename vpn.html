@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Захист мережі та VPN</title>
+</head>
+<body class="detail-page">
+
+    <header>
+        <div class="brand">
+            <span>Посібник з кібербезпеки</span>
+        </div>
+        <div class="user-panel">
+            <span>Користувач: <strong id="displayUser">Гість</strong></span>
+            <button class="logout-btn" id="logoutBtn">Вийти</button>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <div class="detail-top">
+            <a href="index.html" class="back-btn">← Назад на головну</a>
+            <span style="color: #aaaaaa;">Розділ: Захист мережі та VPN</span>
+        </div>
+
+        <section class="detail-hero">
+            <h1>Захист мережі та VPN</h1>
+            <p>
+                Безпека мережі відповідає за захист трафіку між вашим пристроєм, роутером та інтернетом.
+                VPN (Virtual Private Network) створює зашифрований тунель, який ускладнює перехоплення
+                даних у відкритих мережах і приховує реальну IP-адресу від відвіданих сайтів.
+            </p>
+        </section>
+
+        <figure class="detail-gallery">
+            <div class="media-card">
+                <img src="media/vpn-1.jpg" alt="Зашифрований VPN-тунель">
+                <figcaption>1. Зашифрований тунель між пристроєм і VPN-сервером.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/vpn-2.jpg" alt="Ризики відкритого Wi-Fi">
+                <figcaption>2. Публічний Wi-Fi та загроза атак «людина посередині» (MitM).</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/vpn-3.jpg" alt="Налаштування домашнього роутера">
+                <figcaption>3. Безпечний роутер: WPA3/WPA2, змінений пароль адмінки та оновлення.</figcaption>
+            </div>
+        </figure>
+
+        <section class="detail-sections">
+            <div class="detail-box">
+                <h2>Загрози в мережі</h2>
+                <ul>
+                    <li><strong>Evil Twin / Rogue AP:</strong> фейкова точка доступу з назвою кафе чи аеропорту.</li>
+                    <li><strong>Перехоплення метаданих:</strong> провайдер або локальна мережа бачать, до яких вузлів ви підключаєтесь.</li>
+                    <li><strong>Компрометація роутера:</strong> старі прошивки або стандартні паролі <code>admin/admin</code>.</li>
+                </ul>
+            </div>
+
+            <div class="detail-box">
+                <h2>Як захистити з’єднання</h2>
+                <ul>
+                    <li>У публічних мережах використовуйте мобільний інтернет або перевірений VPN (WireGuard, OpenVPN).</li>
+                    <li>Не заходьте в інтернет-банкінг та критичні акаунти через відкритий Wi-Fi.</li>
+                    <li>Оновлюйте прошивку роутера, вимкніть WPS і використовуйте шифрування WPA2/WPA3.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

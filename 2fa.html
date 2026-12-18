@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автентифікація (2FA)</title>
+</head>
+<body class="detail-page">
+
+    <header>
+        <div class="brand">
+            <span>Посібник з кібербезпеки</span>
+        </div>
+        <div class="user-panel">
+            <span>Користувач: <strong id="displayUser">Гість</strong></span>
+            <button class="logout-btn" id="logoutBtn">Вийти</button>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <div class="detail-top">
+            <a href="index.html" class="back-btn">← Назад на головну</a>
+            <span style="color: #aaaaaa;">Розділ: Автентифікація (2FA)</span>
+        </div>
+
+        <section class="detail-hero">
+            <h1>Автентифікація (2FA)</h1>
+            <p>
+                Двофакторна автентифікація вимагає щонайменше двох доказів особи: того, що ви знаєте
+                (пароль), і того, що ви маєте або чим є (код у застосунку, ключ безпеки чи біометрія).
+                Навіть якщо пароль витік, зловмиснику складніше увійти в акаунт.
+            </p>
+        </section>
+
+        <figure class="detail-gallery">
+            <div class="media-card">
+                <img src="media/2fa-1.jpg" alt="Одноразовий код у застосунку автентифікації">
+                <figcaption>1. TOTP-коди, які оновлюються кожні 30 секунд в офлайн-додатку.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/2fa-2.jpg" alt="Апаратний ключ безпеки FIDO2">
+                <figcaption>2. Фізичний ключ (FIDO2 / WebAuthn) з перевіркою домену.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/2fa-3.jpg" alt="Резервні коди відновлення">
+                <figcaption>3. Резервні коди доступу на випадок втрати телефону.</figcaption>
+            </div>
+        </figure>
+
+        <section class="detail-sections">
+            <div class="detail-box">
+                <h2>Види 2FA (від слабших до сильніших)</h2>
+                <ul>
+                    <li><strong>SMS-коди:</strong> базовий рівень, але вразливі до SIM-swap та перехоплення.</li>
+                    <li><strong>Застосунки TOTP:</strong> Google Authenticator, Aegis, Ente Auth — не залежать від мобільної мережі.</li>
+                    <li><strong>FIDO2 / Passkeys:</strong> найстійкіший захист проти фішингу, бо прив’язаний до конкретного сайту.</li>
+                </ul>
+            </div>
+
+            <div class="detail-box">
+                <h2>Чек-лист налаштування</h2>
+                <ul>
+                    <li>Увімкніть 2FA на пошті, головному акаунті та хмарі в першу чергу.</li>
+                    <li>Збережіть резервні коди в захищеному місці (офлайн або в менеджері паролів).</li>
+                    <li>Не передавайте одноразові коди нікому — навіть якщо просять «для перевірки».</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Криптографія та шифрування</title>
+</head>
+<body class="detail-page">
+
+    <header>
+        <div class="brand">
+            <span>Посібник з кібербезпеки</span>
+        </div>
+        <div class="user-panel">
+            <span>Користувач: <strong id="displayUser">Гість</strong></span>
+            <button class="logout-btn" id="logoutBtn">Вийти</button>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <div class="detail-top">
+            <a href="index.html" class="back-btn">← Назад на головну</a>
+            <span style="color: #aaaaaa;">Розділ: Криптографія та шифрування</span>
+        </div>
+
+        <section class="detail-hero">
+            <h1>Криптографія та шифрування</h1>
+            <p>
+                Криптографія — це наука про методи захисту інформації, які роблять дані недоступними для
+                сторонніх. Завдяки шифруванню паролі, банківські операції та повідомлення залишаються
+                конфіденційними навіть у разі перехоплення трафіку.
+            </p>
+        </section>
+
+        <figure class="detail-gallery">
+            <div class="media-card">
+                <img src="media/crypto-1.jpg" alt="Схема симетричного та асиметричного шифрування">
+                <figcaption>1. Перетворення відкритого тексту в шифротекст за допомогою ключа.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/crypto-2.jpg" alt="Протокол HTTPS та сертифікат SSL/TLS">
+                <figcaption>2. Захищене з’єднання HTTPS/TLS між браузером і сервером.</figcaption>
+            </div>
+            <div class="media-card">
+                <img src="media/crypto-3.jpg" alt="Наскрізне шифрування у месенджерах">
+                <figcaption>3. Наскрізне шифрування (E2EE), де ключі є лише в учасників.</figcaption>
+            </div>
+        </figure>
+
+        <section class="detail-sections">
+            <div class="detail-box">
+                <h2>Основні види шифрування</h2>
+                <ul>
+                    <li><strong>Симетричне (AES):</strong> один секретний ключ для шифрування і розшифрування. Дуже швидке, підходить для дисків та архівів.</li>
+                    <li><strong>Асиметричне (RSA, ECC):</strong> пара ключів — публічний (для шифрування) і приватний (для розшифрування). Використовується для HTTPS та цифрових підписів.</li>
+                    <li><strong>Хешування (SHA-256, Argon2):</strong> одностороннє перетворення даних у відбиток фіксованої довжини (так безпечно зберігають паролі).</li>
+                </ul>
+            </div>
+
+            <div class="detail-box">
+                <h2>Де це працює щодня</h2>
+                <ul>
+                    <li><strong>HTTPS / TLS:</strong> «замочок» у браузері гарантує, що дані на сайт передаються у зашифрованому вигляді.</li>
+                    <li><strong>E2EE (End-to-End):</strong> у чатах із наскрізним шифруванням навіть сервер не може прочитати ваші повідомлення.</li>
+                    <li><strong>Шифрування дисків (BitLocker, FileVault):</strong> захищає файли на ноутбуці чи телефоні у разі крадіжки.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
