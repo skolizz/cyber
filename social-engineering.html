@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Соціальна інженерія та дипфейки</title>
+    <link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container se-page">
+        <div class="se-topbar">
+            <a href="index.html" class="card-btn">← Назад на головну</a>
+            <span class="badge badge-social">Маніпуляції</span>
+        </div>
+
+        <header class="se-hero">
+            <div class="se-hero-text">
+                <h1>Соціальна інженерія та дипфейки</h1>
+                <p>
+                    Атакувальники часто не зламують сервери — вони зламують увагу, страх і довіру.
+                    Нижче розібрані типові сценарії дзвінків, повідомлень, голосових фейків і те, як їм протидіяти.
+                </p>
+                <div class="media-tags">
+                    <span class="media-tag">Vishing</span>
+                    <span class="media-tag">Voice Cloning</span>
+                    <span class="media-tag">Pretexting</span>
+                    <span class="media-tag">Zero Trust</span>
+                </div>
+            </div>
+
+            <figure class="se-visual">
+           
+                <svg viewBox="0 0 480 270" role="img" aria-label="Схема атаки: легенда, тиск, запит дії, перевірка">
+                    <rect width="480" height="270" rx="14" fill="#0d1322" />
+                    <circle cx="390" cy="65" r="95" fill="rgba(124,92,255,0.22)" />
+                    <circle cx="110" cy="230" r="80" fill="rgba(56,189,248,0.16)" />
+                    <g fill="#162036" stroke="rgba(183,166,255,0.45)">
+                        <rect x="28" y="38" width="195" height="82" rx="10" />
+                        <rect x="257" y="38" width="195" height="82" rx="10" />
+                        <rect x="28" y="150" width="195" height="82" rx="10" />
+                        <rect x="257" y="150" width="195" height="82" rx="10" />
+                    </g>
+                    <g fill="#eef2ff" font-family="system-ui,sans-serif" font-size="13" font-weight="700">
+                        <text x="44" y="66">1. Легенда та роль</text>
+                        <text x="273" y="66">2. Штучний дедлайн</text>
+                        <text x="44" y="178">3. Токсична дія</text>
+                        <text x="273" y="178">4. Контроль і стоп</text>
+                    </g>
+                    <g fill="#a5b4fc" font-family="system-ui,sans-serif" font-size="11">
+                        <text x="44" y="90">«Банк», «друг», «HR»</text>
+                        <text x="273" y="90">«Лишилось 5 хв»</text>
+                        <text x="44" y="202">Код, переказ, файл</text>
+                        <text x="273" y="202">Дзвінок по своєму номеру</text>
+                    </g>
+                </svg>
+                <figcaption>Анатомія маніпуляції: від легенди до спроби обійти перевірку.</figcaption>
+            </figure>
+        </header>
+
+        <section class="emergency-section">
+            <h2>4 ключові механіки атак</h2>
+            <div class="emergency-grid se-grid-4">
+                <article class="emergency-card">
+                    <span class="step-num">01</span>
+                    <h3>«Служба безпеки» та тиск часом</h3>
+                    <p>Справжні банки й сервіси не просять продиктувати SMS-код, CVV або переказати гроші на «резервний рахунок».</p>
+                </article>
+                <article class="emergency-card">
+                    <span class="step-num">02</span>
+                    <h3>Голосові та відеодипфейки</h3>
+                    <p>Короткого запису голосу з соцмереж вистачає для клонування. Нестандартне прохання «терміново виручити» вимагає подвійної перевірки.</p>
+                </article>
+                <article class="emergency-card">
+                    <span class="step-num">03</span>
+                    <h3>Контрольний дзвінок</h3>
+                    <p>Заверши розмову й зателефонуй людині або в банк за номером з офіційного сайту чи картки, а не з повідомлення.</p>
+                </article>
+                <article class="emergency-card">
+                    <span class="step-num">04</span>
+                    <h3>Кодове слово</h3>
+                    <p>Домовся з близькими про коротке кодове слово для нетипових фінансових або термінових прохань.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="se-block">
+            <h2>Типові сценарії та як їх розпізнати</h2>
+            <div class="se-table-wrap">
+                <table class="se-table">
+                    <thead>
+                        <tr>
+                            <th>Сценарій</th>
+                            <th>Червоний прапорець</th>
+                            <th>Правильна дія</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Дзвінок «з банку»</td>
+                            <td>Просять код з SMS, PIN або встановити програму віддаленого доступу</td>
+                            <td>Покласти слухавку, зателефонувати на номер зі звороту картки</td>
+                        </tr>
+                        <tr>
+                            <td>Голосове від знайомого</td>
+                            <td>Прохання позичити «тільки на карту» з незвичного акаунту</td>
+                            <td>Написати/подзвонити іншим каналом, запитати кодове слово</td>
+                        </tr>
+                        <tr>
+                            <td>Фейковий HR / вакансія</td>
+                            <td>Тестове завдання з архівом `.exe`/`.scr` або «оплата верифікації»</td>
+                            <td>Перевірити домен пошти, не запускати макроси й не платити</td>
+                        </tr>
+                        <tr>
+                            <td>Відеодзвінок-дипфейк</td>
+                            <td>Затримки, артефакти біля рота/країв обличчя, вимога «швидко погодити»</td>
+                            <td>Попросити зробити просту дію в кадрі або зупинити угоду</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+       
+
+        <section class="se-block">
+            <h2>Швидкий чек-лист (без JS)</h2>
+            <ul class="se-checklist">
+                <li><label><input type="checkbox"> Я нікому не передаю одноразові коди (SMS, 2FA, push).</label></li>
+                <li><label><input type="checkbox"> Для фінансових прохань у месенджерах роблю контрольний дзвінок.</label></li>
+                <li><label><input type="checkbox"> У родині або команді є кодове слово для екстрених ситуацій.</label></li>
+                <li><label><input type="checkbox"> У мене прихований номер телефону та обмежені налаштування приватності.</label></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>Основи кібербезпеки</strong>
+                <p>Навчальний проєкт із цифрової гігієни, захисту акаунтів та реагування на інциденти.</p>
+            </div>
+            <nav class="footer-links" aria-label="Навігація у підвалі">
+                <a href="index.html">Головна</a>
+                <a href="phishing.html">Фішинг</a>
+                <a href="passwords.html">Паролі</a>
+                <a href="2fa.html">2FA</a>
+                <a href="vpn.html">VPN</a>
+                <a href="malware.html">Шкідливе ПЗ</a>
+                <a href="crypto.html">Криптобезпека</a>
+            </nav>
+            <div class="footer-meta">
+                <span>© 2026 · Навчальний проєкт</span>
+                <a href="index.html#emergency">Екстрені дії</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
